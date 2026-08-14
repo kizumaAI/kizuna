@@ -6,7 +6,7 @@
 
 **An AI community manager for project communities, working inside Telegram.**
 
-[Website](http://kizunai.pro/) - [Documentation](https://kizumaki.gitbook.io/kizuna-docs) - [Try the bot](https://t.me/KizunaAi_Test_bot) - [X](https://x.com/Kizuna_AI)
+[Website](http://kizunai.pro/) - [Documentation](https://kizunai.gitbook.io/kizuna-docs) - [Try the bot](https://t.me/KizunAi_bot) - [X](https://x.com/Kizuna_AI)
 
 </div>
 
@@ -84,7 +84,7 @@ One Kizuna bot serves many communities. Every query is scoped to a single projec
 | [Answering](docs/answering.md) | Retrieval, grounding, and the fallback rule |
 | [Security](docs/security.md) | Project isolation, credentials, untrusted input |
 
-For the full project documentation, see the [Kizuna docs](https://kizumaki.gitbook.io/kizuna-docs).
+For the full project documentation, see the [Kizuna docs](https://kizunai.gitbook.io/kizuna-docs).
 
 ## Status
 
@@ -94,6 +94,6 @@ Kizuna is in active development and currently free to use.
 
 <div align="center">
 
-[kizunai.pro](http://kizunai.pro/) - [Docs](https://kizumaki.gitbook.io/kizuna-docs) - [Telegram](https://t.me/KizunaAi_Test_bot) - [X](https://x.com/Kizuna_AI)
+[kizunai.pro](http://kizunai.pro/) - [Docs](https://kizunai.gitbook.io/kizuna-docs) - [Telegram](https://t.me/KizunAi_bot) - [X](https://x.com/Kizuna_AI)
 
 </div>
